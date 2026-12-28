@@ -1,12 +1,13 @@
-# DCT-Control-Centre---Mod-menu
-DCT Control Centre — Trainer &amp; Building Tools Take control of your datacenter with a clean in-game menu for money, progression, construction and maintenance. Press INSERT to open the Control Centre and enable the tools you want. Features include: - Money and progression: Add money, set your balance, enable an infinite-money floor, add tokens
+# DCT Control Centre
 
 Description:
+
 DCT Control Centre brings money, progression and building tools together in a native in-game menu for DataCenter Tycoon. Press INSERT while playing alone to open it, then enable the controls you want. All gameplay modifiers start disabled.
 
-Version 0.2.1 removes expensive idle blueprint scans, fixes hold-X rack targeting, and improves menu scaling and text layout. The performance change addresses measured mod-induced stalls; the game's simulation and graphics load still affect performance.
+[Download DCT Control Centre 0.3.1](DCT-Control-Centre-0.3.1.zip) for DataCenter Tycoon 1.0.3 (Steam build 27671594). See the [release notes](DCT-Control-Centre/CHANGELOG.md) and [test results](DCT-Control-Centre/TESTING.md).
 
 Installation instructions
+
 1. Close DataCenter Tycoon.
 
 2. Install the official standard UE4SS 4.0.0 runtime beside AITycoon\Binaries\Win64\AITycoon-Win64-Shipping.exe, following the runtime's installation instructions.
@@ -25,11 +26,11 @@ Money and progression: Add custom amounts, set an exact balance, maintain an inf
 
 Cable length: Enter a custom distance in metres or use Unlimited, which applies a 10,000 km ceiling. Normal routing and cable capacity rules remain in effect.
 
-Distributor and junction chains: Choose a custom depth from 1 to 256 stages, or use the 256-stage Unlimited preset. Physical sockets and equipment throughput remain native.
+Set the distributor and junction chain depth separately from capacity. Under Infrastructure, enable Unlimited power capacity to raise the normal 20-400 kW splitter tiers to 100,000,000 kW. Generators, grid power, substations and transformers also support 100,000,000 kW. Rack PSUs support 100,000,000 W. UPS backup lasts up to 1,000,000,000 seconds with increased charging. Coolant and data splitters share the native splitter tiers.
 
 Sell entire racks: Enable Sell entire rack with X on the Cables & Building page, close the menu, aim at the rack frame, and hold X. Installed components sell first, followed by the rack, using the game's removal and refund system.
 
-Maintenance off: Disable new random device breakdowns, rack outages, drive failures and cable damage, and extend filter/cooling-loop wear intervals. Existing faults still require normal repairs. Disabling the switch restores the original settings.
+Maintenance off keeps installed salt bags, cartridges, membranes and cooling packs full. It prevents new drive, blade, cable and equipment failures. Existing faults still need repair.
 
 Blueprint group removal: Enable Blueprint group selection, paste a blueprint, then look at an object in that placement. The group highlights; press F7 to review and confirm removal of the entire placement, including installed rack hardware. Groups are tracked only for the current facility session; older and previous-session placements are unavailable.
 
@@ -47,7 +48,8 @@ Requirements
 
 Windows Steam full version of DataCenter Tycoon, app 5458740.
 
-Supported Steam build: 27299738. Gameplay changes are blocked on other build IDs.
+Supported Steam build: 27671594. Gameplay changes are blocked on other build IDs.
+
 Official standard UE4SS 4.0.0.
 
 Solo play with local host authority and exactly one player. Multiplayer is unsupported.
@@ -59,3 +61,4 @@ Shout outs
 Thanks to the DataCenter Tycoon developers and the UE4SS contributors whose work makes this integration possible.
 
 This mod's code, interface and page description were developed with OpenAI Codex. Generative AI was used in creating the mod and this description. This is an unofficial community mod.
+
